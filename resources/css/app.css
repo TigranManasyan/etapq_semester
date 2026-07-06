@@ -1,0 +1,18 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'sweetalert2/dist/sweetalert2.min.css';
+
+body {
+    background: #f7f8fa;
+}
+
+.grade-input {
+    text-align: center;
+}
+
+#notif-items .dropdown-item {
+    white-space: normal;
+}
+
+#notif-items .dropdown-item .small {
+    color: #6c757d;
+}
